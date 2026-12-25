@@ -1,5 +1,9 @@
 # pre-pr-audit
 
+[![CI](https://github.com/saulo445/pre-pr-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/saulo445/pre-pr-audit/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![Node.js 18+](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)](./package.json)
+
 An open-source **Agent Skill** (`SKILL.md`) that runs a fast, deterministic pre-flight audit on your local Git diff before you open a pull request — catching accidental leaks, debug leftovers, focused tests (`.only`), lockfile drift, and oversized diffs, then drafting a clean, evidence-based PR description.
 
 Works with **Antigravity**, **Claude Code**, **Cursor**, **Codex**, **Gemini CLI**, and any agent supporting the [Agent Skills](https://agentskills.io) standard.
