@@ -136,6 +136,10 @@ Ideas for v0.2+:
 
 Pull requests and issues are welcome!
 
+## Related Skills
+
+- [**token-diet**](https://github.com/saulo445/token-diet) — Two zero-dependency Agent Skills (`context-diet` + `repo-skeleton`) that cut AI coding agent token waste.
+
 ## License
 
 [MIT](./LICENSE)
