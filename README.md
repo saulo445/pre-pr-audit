@@ -1,3 +1,5 @@
+![pre-pr-audit](./docs/banner.jpg)
+
 # pre-pr-audit
 
 [![CI](https://github.com/saulo445/pre-pr-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/saulo445/pre-pr-audit/actions/workflows/ci.yml)
